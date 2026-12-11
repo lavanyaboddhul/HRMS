@@ -1,0 +1,29 @@
+
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django files
+*.log
+db.sqlite3
+staticfiles/
+
+# Secret credentials
+.env
+.env.*
+!.env.example
+client_secret.json
+token.pickle
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system
+Thumbs.db
+.DS_Store

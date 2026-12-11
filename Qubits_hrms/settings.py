@@ -120,7 +120,7 @@ CALENDARIFIC_API_KEY = 'TysCgdrgeID0wgNcmUY6A0R4Aw5emXtq'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': '',          # Your database name
+        'NAME': 'jobhrms',          # Your database name
         'USER': 'root',             # XAMPP default
         'PASSWORD': '',             # No password by default in XAMPP
         'HOST': '127.0.0.1',        # Or 'localhost'
